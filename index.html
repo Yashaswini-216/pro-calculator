@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A minimalist, futuristic math assistant for solving complex expressions instantly.">
+    <title>Quantum Solver</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Accents -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="app-container">
+        <!-- Main Workspace -->
+        <main class="workspace">
+            <header class="workspace-header">
+                <h1 class="logo">Quantum Solver</h1>
+                <p class="subtitle">Ask any mathematical question</p>
+            </header>
+
+            <!-- Command Section -->
+            <section class="command-section">
+                <div class="input-wrapper">
+                    <input type="text" id="math-input" placeholder="Type your expression... (e.g. sin(45) * 10)" autocomplete="off" autofocus>
+                    <div class="shortcut-hint">Enter to solve</div>
+                </div>
+
+                <div class="result-area" id="result-area">
+                    <div class="result-label">Result</div>
+                    <div class="result-value" id="result-value">0</div>
+                    <div class="expression-preview" id="expression-preview">---</div>
+                </div>
+            </section>
+
+            <!-- Quick Actions / Function Library -->
+            <section class="action-shelf">
+                <div class="shelf-label">Common Functions</div>
+                <div class="chip-container">
+                    <button class="chip" data-cmd="sin(">sin</button>
+                    <button class="chip" data-cmd="cos(">cos</button>
+                    <button class="chip" data-cmd="tan(">tan</button>
+                    <button class="chip" data-cmd="sqrt(">sqrt</button>
+                    <button class="chip" data-cmd="log(">log</button>
+                    <button class="chip" data-cmd="^">pow</button>
+                    <button class="chip" data-cmd="pi">π</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Timeline / History -->
+    <aside class="timeline-panel" id="timeline-panel">
+        <div class="timeline-header">
+            <h2>Recent Solves</h2>
+            <button id="close-timeline" class="icon-btn">&times;</button>
+        </div>
+        <div class="timeline-list" id="timeline-list">
+            <div class="empty-state">Your history will appear here</div>
+        </div>
+        <button id="clear-history" class="clear-btn">Clear History</button>
+    </aside>
+
+    <!-- Floating Toggle -->
+    <button class="history-toggle" id="history-toggle" title="View Recent Solves">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
